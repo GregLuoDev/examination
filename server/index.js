@@ -11,9 +11,9 @@ app.use(bodyParser.json({ limit: "10mb", extended: true })); // handle json data
 app.use(bodyParser.urlencoded({ limit: "10mb", extended: true })); // handle URL-encoded data
 app.set("trust proxy", true);
 
-//https://github.com/mysqljs/mysql
-var mysql = require("mysql");
-//https://github.com/mysqljs/mysql#pooling-connections
+//https://github.com/sidorares/node-mysql2
+var mysql = require("mysql2");
+//https://github.com/sidorares/node-mysql2#using-connection-pools
 var conn = mysql.createPool({
   connectionLimit: 10,
   host: "localhost",

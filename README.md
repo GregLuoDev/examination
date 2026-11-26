@@ -20,3 +20,6 @@ $ yarn generate
 ```
 
 For detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).
+
+// Start mySQL
+Start MySQL80 from Windows Services, or run Start-Service MySQL80 in an elevated PowerShell window. Then retry the app; its connection settings are in server/index.js.
