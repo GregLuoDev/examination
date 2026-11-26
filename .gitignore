@@ -1,3 +1,6 @@
+# Nuxt generated files
+/.nuxt/
+
 # Angular specific
 /dist/
 /out-tsc/

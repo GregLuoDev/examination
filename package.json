@@ -36,8 +36,7 @@
     "stylus": "^0.54.7",
     "stylus-loader": "^4.1.1",
     "tiptap": "^1.27.1",
-    "tiptap-extension-subscript": "^0.1.0",
-    "tiptap-extension-superscript": "^0.1.0",
+    "tiptap-commands": "^1.15.0",
     "tiptap-extensions": "^1.33.2",
     "vee-validate": "^3.4.2",
     "vue-excel-xlsx": "^1.0.11",
@@ -64,8 +63,5 @@
     "eslint-plugin-vue": "^7.1.0",
     "nodemon": "^2.0.4",
     "prettier": "^2.0.5"
-  },
-  "resolutions": {
-    "prosemirror-model": "1.9.1"
   }
 }

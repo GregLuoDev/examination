@@ -273,8 +273,7 @@ import {
   TableCell,
   TableRow,
 } from "tiptap-extensions";
-import { Superscript } from "tiptap-extension-superscript";
-import { Subscript } from "tiptap-extension-subscript";
+import { Subscript, Superscript } from "./marks";
 
 //https://tiptap.dev/
 export default {
