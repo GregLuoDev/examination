@@ -1,0 +1,51 @@
+[
+  {
+    "name": "login",
+    "path": "/login",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\login.vue",
+    "chunkName": "pages/login",
+    "_name": "_5e140f37"
+  },
+  {
+    "name": "people",
+    "path": "/people",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\people.vue",
+    "chunkName": "pages/people",
+    "_name": "_1bb8f2b1"
+  },
+  {
+    "name": "questions",
+    "path": "/questions",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\questions.vue",
+    "chunkName": "pages/questions",
+    "_name": "_2f68041b"
+  },
+  {
+    "name": "redo",
+    "path": "/redo",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\redo.vue",
+    "chunkName": "pages/redo",
+    "_name": "_5feef5c0"
+  },
+  {
+    "name": "register",
+    "path": "/register",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\register.vue",
+    "chunkName": "pages/register",
+    "_name": "_82b0ab76"
+  },
+  {
+    "name": "test",
+    "path": "/test",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\test.vue",
+    "chunkName": "pages/test",
+    "_name": "_8cabf498"
+  },
+  {
+    "name": "index",
+    "path": "/",
+    "component": "D:\\\\66事业\\\\01 Examination\\\\code\\\\pages\\\\index.vue",
+    "chunkName": "pages/index",
+    "_name": "_d72727c0"
+  }
+]

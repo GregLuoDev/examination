@@ -1,0 +1,31 @@
+
+[
+    {
+      "src": "./pic/3.jpg",
+      "title": "Thinking Skills Assessment (TSA)",
+      "text":
+        "Our TSA is designed for new Thinking Skills tests, including <span style='color: red;'>Critical Thinking Skills , and Problem-Solving Skills</span> of Cambridge Assessment.",
+      "text2":"Critical Thinking includes Drawing a Conclusion, Identify an Assumption, Assessing the Impact of Additional Evidence, Matching Arguments, Drawing a Conclusion. Problem-Solving Skills includes Relevant Selection, Finding Procedures, etc."
+    },
+    {
+      "src": "./pic/1.jpg",
+      "title": "Simulate Real Test",
+      "text":
+        "Online trial and practice tests are carefully designed to closely match the actual test environment. Each test has the same number of questions with the time limit as the actual test. The question distribution is close to the actual exam.",
+      "text2":"Students can skip the questions, re-visit previously attempted questions and can change the answer in mock tests as long they still have time to complete the test. "
+    },
+    {
+      "src": "./pic/2.jpg",
+      "title": "Redo and Review",
+      "text":
+        "Students can instantly review all questions after completing the test. The test review provides the correct answers. It also provides solution for some questions.",
+      "text2":"Students can also review and redo the wrong questions of previously completed tests."
+    },
+    {
+      "src": "./pic/4.jpg",
+      "title": "Keeping updating to fit the changes of testing",
+      "text":
+        "Our teachers and curriculum developers have been and will continue adjusting our strategy as necessary in order to provide the best educational services possible – keep developing tests for critical thinking and problem solving skills.",
+        "text2": " Our focus has always been on academic enrichment rather than rote learning, and we welcome the changes to make the assessments as equitable and effective as possible."
+    }
+  ]
